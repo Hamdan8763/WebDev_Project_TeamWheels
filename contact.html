@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Hot Wheels</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Hot Wheels</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section>
+            <h2>Contact Us</h2>
+
+            <p>Please complete the form below to contact Hot Wheels.</p>
+
+            <form onsubmit="return validateForm()">
+
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName" required>
+
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="reason">Reason for Inquiry:</label>
+
+                <select id="reason" name="reason" required>
+                    <option value="">Select a reason</option>
+                    <option value="general">General</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="technical support">Technical Support</option>
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hot Wheels</p>
+    </footer>
+
+    <script>
+
+        function validateForm() {
+
+            let firstName = document.getElementById("firstName").value;
+
+            if (firstName.length < 2) {
+
+                alert("First name must contain at least 2 characters.");
+
+                return false;
+            }
+
+            return true;
+        }
+
+    </script>
+
+</body>
+</html>
